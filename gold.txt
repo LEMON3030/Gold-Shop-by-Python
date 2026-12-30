@@ -1,0 +1,3 @@
+ring,DM5,italy,2020,10,14,
+ring2,g5,iran,2015,15.25,24,
+ring3,MG6,usa,2019,20,12,
